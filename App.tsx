@@ -149,7 +149,7 @@ function App() {
                       <ul className="list-disc pl-4 text-xs space-y-2 text-gray-400">
                         <li>가이드가 폰 <strong>핫스팟</strong>을 켭니다.</li>
                         <li>여행객들이 그 핫스팟 와이파이에 접속합니다.</li>
-                        <li>가이드 폰의 <strong>설정 > 내 IP</strong>를 확인합니다.</li>
+                        <li>가이드 폰의 <strong>설정 &gt; 내 IP</strong>를 확인합니다.</li>
                       </ul>
                     </div>
 
