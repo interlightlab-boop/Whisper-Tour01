@@ -1,12 +1,11 @@
 {
-  "short_name": "Whisper",
+  "short_name": "WhisperTour",
   "name": "Whisper Tour Guide",
   "icons": [
     {
-      "src": "https://cdn-icons-png.flaticon.com/512/2591/2591322.png",
-      "type": "image/png",
+      "src": "https://cdn-icons-png.flaticon.com/512/8636/8636083.png",
       "sizes": "512x512",
-      "purpose": "any maskable"
+      "type": "image/png"
     }
   ],
   "start_url": ".",
