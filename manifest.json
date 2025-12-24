@@ -1,0 +1,16 @@
+{
+  "short_name": "Whisper",
+  "name": "Whisper Tour Guide",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2591/2591322.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#111827",
+  "background_color": "#111827"
+}
