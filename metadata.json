@@ -1,0 +1,7 @@
+{
+  "name": "Whisper Tour",
+  "description": "A local voice broadcasting PWA for tour guides and groups using WebRTC.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
